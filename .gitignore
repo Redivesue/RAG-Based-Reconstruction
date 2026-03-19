@@ -1,9 +1,11 @@
 # 模型文件（体积较大）
 models/
 
-# 可重新生成的数据（运行 stage2/3/4/5 即可生成）
+# 原始数据与运行脚本产生的中间数据（均可通过 stage1~5 重新生成）
+data/raw/
 data/chroma_db/
 data/saved_fragments/
+data/rag_manifest.json
 results/
 
 # Python
