@@ -1,0 +1,814 @@
+{
+  "documents": [
+    {
+      "doc_id": "doc_001",
+      "status": "success",
+      "num_fragments": 10,
+      "prompt_tokens": 3349,
+      "completion_tokens": 1216,
+      "total_tokens": 4565
+    },
+    {
+      "doc_id": "doc_002",
+      "status": "success",
+      "num_fragments": 8,
+      "prompt_tokens": 3092,
+      "completion_tokens": 2410,
+      "total_tokens": 5502
+    },
+    {
+      "doc_id": "doc_003",
+      "status": "success",
+      "num_fragments": 8,
+      "prompt_tokens": 2825,
+      "completion_tokens": 1644,
+      "total_tokens": 4469
+    },
+    {
+      "doc_id": "doc_004",
+      "status": "success",
+      "num_fragments": 9,
+      "prompt_tokens": 5134,
+      "completion_tokens": 2751,
+      "total_tokens": 7885
+    },
+    {
+      "doc_id": "doc_005",
+      "status": "success",
+      "num_fragments": 8,
+      "prompt_tokens": 2877,
+      "completion_tokens": 999,
+      "total_tokens": 3876
+    },
+    {
+      "doc_id": "doc_006",
+      "status": "success",
+      "num_fragments": 13,
+      "prompt_tokens": 5217,
+      "completion_tokens": 2561,
+      "total_tokens": 7778
+    },
+    {
+      "doc_id": "doc_007",
+      "status": "success",
+      "num_fragments": 9,
+      "prompt_tokens": 3313,
+      "completion_tokens": 1342,
+      "total_tokens": 4655
+    },
+    {
+      "doc_id": "doc_008",
+      "status": "success",
+      "num_fragments": 13,
+      "prompt_tokens": 6436,
+      "completion_tokens": 4007,
+      "total_tokens": 10443
+    },
+    {
+      "doc_id": "doc_009",
+      "status": "success",
+      "num_fragments": 11,
+      "prompt_tokens": 3366,
+      "completion_tokens": 1689,
+      "total_tokens": 5055
+    },
+    {
+      "doc_id": "doc_010",
+      "status": "success",
+      "num_fragments": 11,
+      "prompt_tokens": 4456,
+      "completion_tokens": 3076,
+      "total_tokens": 7532
+    },
+    {
+      "doc_id": "doc_011",
+      "status": "success",
+      "num_fragments": 12,
+      "prompt_tokens": 4592,
+      "completion_tokens": 2985,
+      "total_tokens": 7577
+    },
+    {
+      "doc_id": "doc_012",
+      "status": "success",
+      "num_fragments": 12,
+      "prompt_tokens": 5399,
+      "completion_tokens": 4624,
+      "total_tokens": 10023
+    },
+    {
+      "doc_id": "doc_013",
+      "status": "success",
+      "num_fragments": 8,
+      "prompt_tokens": 2767,
+      "completion_tokens": 1989,
+      "total_tokens": 4756
+    },
+    {
+      "doc_id": "doc_014",
+      "status": "success",
+      "num_fragments": 9,
+      "prompt_tokens": 2701,
+      "completion_tokens": 1433,
+      "total_tokens": 4134
+    },
+    {
+      "doc_id": "doc_015",
+      "status": "success",
+      "num_fragments": 11,
+      "prompt_tokens": 3902,
+      "completion_tokens": 2967,
+      "total_tokens": 6869
+    },
+    {
+      "doc_id": "doc_016",
+      "status": "success",
+      "num_fragments": 8,
+      "prompt_tokens": 2181,
+      "completion_tokens": 461,
+      "total_tokens": 2642
+    },
+    {
+      "doc_id": "doc_017",
+      "status": "success",
+      "num_fragments": 9,
+      "prompt_tokens": 2509,
+      "completion_tokens": 823,
+      "total_tokens": 3332
+    },
+    {
+      "doc_id": "doc_018",
+      "status": "success",
+      "num_fragments": 11,
+      "prompt_tokens": 5482,
+      "completion_tokens": 4552,
+      "total_tokens": 10034
+    },
+    {
+      "doc_id": "doc_019",
+      "status": "success",
+      "num_fragments": 9,
+      "prompt_tokens": 3164,
+      "completion_tokens": 1969,
+      "total_tokens": 5133
+    },
+    {
+      "doc_id": "doc_020",
+      "status": "success",
+      "num_fragments": 14,
+      "prompt_tokens": 5836,
+      "completion_tokens": 3860,
+      "total_tokens": 9696
+    },
+    {
+      "doc_id": "doc_021",
+      "status": "success",
+      "num_fragments": 6,
+      "prompt_tokens": 2145,
+      "completion_tokens": 1215,
+      "total_tokens": 3360
+    },
+    {
+      "doc_id": "doc_022",
+      "status": "success",
+      "num_fragments": 14,
+      "prompt_tokens": 5150,
+      "completion_tokens": 3665,
+      "total_tokens": 8815
+    },
+    {
+      "doc_id": "doc_023",
+      "status": "success",
+      "num_fragments": 8,
+      "prompt_tokens": 4249,
+      "completion_tokens": 2896,
+      "total_tokens": 7145
+    },
+    {
+      "doc_id": "doc_024",
+      "status": "success",
+      "num_fragments": 9,
+      "prompt_tokens": 3231,
+      "completion_tokens": 1457,
+      "total_tokens": 4688
+    },
+    {
+      "doc_id": "doc_025",
+      "status": "error",
+      "error": "name 'time' is not defined",
+      "num_fragments": 13,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0
+    },
+    {
+      "doc_id": "doc_026",
+      "status": "success",
+      "num_fragments": 12,
+      "prompt_tokens": 5036,
+      "completion_tokens": 2787,
+      "total_tokens": 7823
+    },
+    {
+      "doc_id": "doc_027",
+      "status": "success",
+      "num_fragments": 11,
+      "prompt_tokens": 4421,
+      "completion_tokens": 2683,
+      "total_tokens": 7104
+    },
+    {
+      "doc_id": "doc_028",
+      "status": "success",
+      "num_fragments": 13,
+      "prompt_tokens": 5432,
+      "completion_tokens": 5133,
+      "total_tokens": 10565
+    },
+    {
+      "doc_id": "doc_029",
+      "status": "success",
+      "num_fragments": 9,
+      "prompt_tokens": 2520,
+      "completion_tokens": 982,
+      "total_tokens": 3502
+    },
+    {
+      "doc_id": "doc_030",
+      "status": "success",
+      "num_fragments": 8,
+      "prompt_tokens": 2514,
+      "completion_tokens": 596,
+      "total_tokens": 3110
+    },
+    {
+      "doc_id": "doc_031",
+      "status": "success",
+      "num_fragments": 10,
+      "prompt_tokens": 3208,
+      "completion_tokens": 772,
+      "total_tokens": 3980
+    },
+    {
+      "doc_id": "doc_032",
+      "status": "success",
+      "num_fragments": 8,
+      "prompt_tokens": 4151,
+      "completion_tokens": 3458,
+      "total_tokens": 7609
+    },
+    {
+      "doc_id": "doc_033",
+      "status": "success",
+      "num_fragments": 9,
+      "prompt_tokens": 3230,
+      "completion_tokens": 1235,
+      "total_tokens": 4465
+    },
+    {
+      "doc_id": "doc_034",
+      "status": "success",
+      "num_fragments": 8,
+      "prompt_tokens": 3902,
+      "completion_tokens": 2178,
+      "total_tokens": 6080
+    },
+    {
+      "doc_id": "doc_035",
+      "status": "success",
+      "num_fragments": 8,
+      "prompt_tokens": 3046,
+      "completion_tokens": 1997,
+      "total_tokens": 5043
+    },
+    {
+      "doc_id": "doc_036",
+      "status": "success",
+      "num_fragments": 7,
+      "prompt_tokens": 3962,
+      "completion_tokens": 2813,
+      "total_tokens": 6775
+    },
+    {
+      "doc_id": "doc_037",
+      "status": "success",
+      "num_fragments": 10,
+      "prompt_tokens": 3642,
+      "completion_tokens": 2333,
+      "total_tokens": 5975
+    },
+    {
+      "doc_id": "doc_038",
+      "status": "success",
+      "num_fragments": 9,
+      "prompt_tokens": 2270,
+      "completion_tokens": 357,
+      "total_tokens": 2627
+    },
+    {
+      "doc_id": "doc_039",
+      "status": "success",
+      "num_fragments": 14,
+      "prompt_tokens": 3682,
+      "completion_tokens": 943,
+      "total_tokens": 4625
+    },
+    {
+      "doc_id": "doc_040",
+      "status": "success",
+      "num_fragments": 11,
+      "prompt_tokens": 3299,
+      "completion_tokens": 1750,
+      "total_tokens": 5049
+    },
+    {
+      "doc_id": "doc_041",
+      "status": "success",
+      "num_fragments": 13,
+      "prompt_tokens": 6216,
+      "completion_tokens": 2997,
+      "total_tokens": 9213
+    },
+    {
+      "doc_id": "doc_042",
+      "status": "success",
+      "num_fragments": 7,
+      "prompt_tokens": 3425,
+      "completion_tokens": 1736,
+      "total_tokens": 5161
+    },
+    {
+      "doc_id": "doc_043",
+      "status": "success",
+      "num_fragments": 3,
+      "prompt_tokens": 1396,
+      "completion_tokens": 1786,
+      "total_tokens": 3182
+    },
+    {
+      "doc_id": "doc_044",
+      "status": "success",
+      "num_fragments": 9,
+      "prompt_tokens": 3354,
+      "completion_tokens": 1741,
+      "total_tokens": 5095
+    },
+    {
+      "doc_id": "doc_045",
+      "status": "success",
+      "num_fragments": 7,
+      "prompt_tokens": 3705,
+      "completion_tokens": 2260,
+      "total_tokens": 5965
+    },
+    {
+      "doc_id": "doc_046",
+      "status": "success",
+      "num_fragments": 13,
+      "prompt_tokens": 4900,
+      "completion_tokens": 4341,
+      "total_tokens": 9241
+    },
+    {
+      "doc_id": "doc_047",
+      "status": "success",
+      "num_fragments": 9,
+      "prompt_tokens": 4174,
+      "completion_tokens": 3590,
+      "total_tokens": 7764
+    },
+    {
+      "doc_id": "doc_048",
+      "status": "success",
+      "num_fragments": 12,
+      "prompt_tokens": 5569,
+      "completion_tokens": 2664,
+      "total_tokens": 8233
+    },
+    {
+      "doc_id": "doc_049",
+      "status": "success",
+      "num_fragments": 9,
+      "prompt_tokens": 3687,
+      "completion_tokens": 3195,
+      "total_tokens": 6882
+    },
+    {
+      "doc_id": "doc_050",
+      "status": "success",
+      "num_fragments": 16,
+      "prompt_tokens": 5727,
+      "completion_tokens": 3439,
+      "total_tokens": 9166
+    },
+    {
+      "doc_id": "doc_051",
+      "status": "success",
+      "num_fragments": 13,
+      "prompt_tokens": 6809,
+      "completion_tokens": 4667,
+      "total_tokens": 11476
+    },
+    {
+      "doc_id": "doc_052",
+      "status": "success",
+      "num_fragments": 13,
+      "prompt_tokens": 4384,
+      "completion_tokens": 1827,
+      "total_tokens": 6211
+    },
+    {
+      "doc_id": "doc_053",
+      "status": "success",
+      "num_fragments": 11,
+      "prompt_tokens": 4280,
+      "completion_tokens": 2686,
+      "total_tokens": 6966
+    },
+    {
+      "doc_id": "doc_054",
+      "status": "success",
+      "num_fragments": 15,
+      "prompt_tokens": 4909,
+      "completion_tokens": 1586,
+      "total_tokens": 6495
+    },
+    {
+      "doc_id": "doc_055",
+      "status": "success",
+      "num_fragments": 9,
+      "prompt_tokens": 2327,
+      "completion_tokens": 388,
+      "total_tokens": 2715
+    },
+    {
+      "doc_id": "doc_056",
+      "status": "success",
+      "num_fragments": 13,
+      "prompt_tokens": 4738,
+      "completion_tokens": 2906,
+      "total_tokens": 7644
+    },
+    {
+      "doc_id": "doc_057",
+      "status": "success",
+      "num_fragments": 9,
+      "prompt_tokens": 2797,
+      "completion_tokens": 1172,
+      "total_tokens": 3969
+    },
+    {
+      "doc_id": "doc_058",
+      "status": "success",
+      "num_fragments": 9,
+      "prompt_tokens": 4389,
+      "completion_tokens": 2975,
+      "total_tokens": 7364
+    },
+    {
+      "doc_id": "doc_059",
+      "status": "success",
+      "num_fragments": 10,
+      "prompt_tokens": 4815,
+      "completion_tokens": 1947,
+      "total_tokens": 6762
+    },
+    {
+      "doc_id": "doc_060",
+      "status": "success",
+      "num_fragments": 10,
+      "prompt_tokens": 4022,
+      "completion_tokens": 2480,
+      "total_tokens": 6502
+    },
+    {
+      "doc_id": "doc_061",
+      "status": "success",
+      "num_fragments": 12,
+      "prompt_tokens": 3710,
+      "completion_tokens": 1226,
+      "total_tokens": 4936
+    },
+    {
+      "doc_id": "doc_062",
+      "status": "success",
+      "num_fragments": 9,
+      "prompt_tokens": 4473,
+      "completion_tokens": 2360,
+      "total_tokens": 6833
+    },
+    {
+      "doc_id": "doc_063",
+      "status": "success",
+      "num_fragments": 16,
+      "prompt_tokens": 5678,
+      "completion_tokens": 3292,
+      "total_tokens": 8970
+    },
+    {
+      "doc_id": "doc_064",
+      "status": "success",
+      "num_fragments": 9,
+      "prompt_tokens": 2739,
+      "completion_tokens": 979,
+      "total_tokens": 3718
+    },
+    {
+      "doc_id": "doc_065",
+      "status": "success",
+      "num_fragments": 11,
+      "prompt_tokens": 3762,
+      "completion_tokens": 1663,
+      "total_tokens": 5425
+    },
+    {
+      "doc_id": "doc_066",
+      "status": "success",
+      "num_fragments": 9,
+      "prompt_tokens": 2983,
+      "completion_tokens": 1144,
+      "total_tokens": 4127
+    },
+    {
+      "doc_id": "doc_067",
+      "status": "success",
+      "num_fragments": 10,
+      "prompt_tokens": 4974,
+      "completion_tokens": 2897,
+      "total_tokens": 7871
+    },
+    {
+      "doc_id": "doc_068",
+      "status": "success",
+      "num_fragments": 8,
+      "prompt_tokens": 2149,
+      "completion_tokens": 370,
+      "total_tokens": 2519
+    },
+    {
+      "doc_id": "doc_069",
+      "status": "success",
+      "num_fragments": 10,
+      "prompt_tokens": 3652,
+      "completion_tokens": 1398,
+      "total_tokens": 5050
+    },
+    {
+      "doc_id": "doc_070",
+      "status": "success",
+      "num_fragments": 9,
+      "prompt_tokens": 3555,
+      "completion_tokens": 2794,
+      "total_tokens": 6349
+    },
+    {
+      "doc_id": "doc_071",
+      "status": "success",
+      "num_fragments": 15,
+      "prompt_tokens": 7114,
+      "completion_tokens": 5895,
+      "total_tokens": 13009
+    },
+    {
+      "doc_id": "doc_072",
+      "status": "success",
+      "num_fragments": 16,
+      "prompt_tokens": 4891,
+      "completion_tokens": 2391,
+      "total_tokens": 7282
+    },
+    {
+      "doc_id": "doc_073",
+      "status": "success",
+      "num_fragments": 9,
+      "prompt_tokens": 2933,
+      "completion_tokens": 1839,
+      "total_tokens": 4772
+    },
+    {
+      "doc_id": "doc_074",
+      "status": "success",
+      "num_fragments": 16,
+      "prompt_tokens": 7131,
+      "completion_tokens": 2780,
+      "total_tokens": 9911
+    },
+    {
+      "doc_id": "doc_075",
+      "status": "success",
+      "num_fragments": 12,
+      "prompt_tokens": 4065,
+      "completion_tokens": 1941,
+      "total_tokens": 6006
+    },
+    {
+      "doc_id": "doc_076",
+      "status": "success",
+      "num_fragments": 9,
+      "prompt_tokens": 4032,
+      "completion_tokens": 1983,
+      "total_tokens": 6015
+    },
+    {
+      "doc_id": "doc_077",
+      "status": "success",
+      "num_fragments": 13,
+      "prompt_tokens": 5098,
+      "completion_tokens": 3941,
+      "total_tokens": 9039
+    },
+    {
+      "doc_id": "doc_078",
+      "status": "success",
+      "num_fragments": 13,
+      "prompt_tokens": 4635,
+      "completion_tokens": 20,
+      "total_tokens": 4655
+    },
+    {
+      "doc_id": "doc_079",
+      "status": "success",
+      "num_fragments": 8,
+      "prompt_tokens": 3911,
+      "completion_tokens": 592,
+      "total_tokens": 4503
+    },
+    {
+      "doc_id": "doc_080",
+      "status": "success",
+      "num_fragments": 8,
+      "prompt_tokens": 2551,
+      "completion_tokens": 1878,
+      "total_tokens": 4429
+    },
+    {
+      "doc_id": "doc_081",
+      "status": "success",
+      "num_fragments": 9,
+      "prompt_tokens": 3279,
+      "completion_tokens": 2158,
+      "total_tokens": 5437
+    },
+    {
+      "doc_id": "doc_082",
+      "status": "success",
+      "num_fragments": 12,
+      "prompt_tokens": 5480,
+      "completion_tokens": 4254,
+      "total_tokens": 9734
+    },
+    {
+      "doc_id": "doc_083",
+      "status": "success",
+      "num_fragments": 12,
+      "prompt_tokens": 5853,
+      "completion_tokens": 1499,
+      "total_tokens": 7352
+    },
+    {
+      "doc_id": "doc_084",
+      "status": "success",
+      "num_fragments": 13,
+      "prompt_tokens": 4775,
+      "completion_tokens": 2039,
+      "total_tokens": 6814
+    },
+    {
+      "doc_id": "doc_085",
+      "status": "success",
+      "num_fragments": 16,
+      "prompt_tokens": 7059,
+      "completion_tokens": 4472,
+      "total_tokens": 11531
+    },
+    {
+      "doc_id": "doc_086",
+      "status": "success",
+      "num_fragments": 10,
+      "prompt_tokens": 3291,
+      "completion_tokens": 154,
+      "total_tokens": 3445
+    },
+    {
+      "doc_id": "doc_087",
+      "status": "success",
+      "num_fragments": 10,
+      "prompt_tokens": 4257,
+      "completion_tokens": 2095,
+      "total_tokens": 6352
+    },
+    {
+      "doc_id": "doc_088",
+      "status": "success",
+      "num_fragments": 10,
+      "prompt_tokens": 4530,
+      "completion_tokens": 2174,
+      "total_tokens": 6704
+    },
+    {
+      "doc_id": "doc_089",
+      "status": "success",
+      "num_fragments": 8,
+      "prompt_tokens": 4334,
+      "completion_tokens": 3316,
+      "total_tokens": 7650
+    },
+    {
+      "doc_id": "doc_090",
+      "status": "success",
+      "num_fragments": 16,
+      "prompt_tokens": 7499,
+      "completion_tokens": 5779,
+      "total_tokens": 13278
+    },
+    {
+      "doc_id": "doc_091",
+      "status": "success",
+      "num_fragments": 10,
+      "prompt_tokens": 2668,
+      "completion_tokens": 1041,
+      "total_tokens": 3709
+    },
+    {
+      "doc_id": "doc_092",
+      "status": "success",
+      "num_fragments": 13,
+      "prompt_tokens": 3339,
+      "completion_tokens": 2372,
+      "total_tokens": 5711
+    },
+    {
+      "doc_id": "doc_093",
+      "status": "success",
+      "num_fragments": 10,
+      "prompt_tokens": 5332,
+      "completion_tokens": 3985,
+      "total_tokens": 9317
+    },
+    {
+      "doc_id": "doc_094",
+      "status": "success",
+      "num_fragments": 13,
+      "prompt_tokens": 7465,
+      "completion_tokens": 4641,
+      "total_tokens": 12106
+    },
+    {
+      "doc_id": "doc_095",
+      "status": "success",
+      "num_fragments": 13,
+      "prompt_tokens": 3154,
+      "completion_tokens": 1853,
+      "total_tokens": 5007
+    },
+    {
+      "doc_id": "doc_096",
+      "status": "success",
+      "num_fragments": 11,
+      "prompt_tokens": 5249,
+      "completion_tokens": 3681,
+      "total_tokens": 8930
+    },
+    {
+      "doc_id": "doc_097",
+      "status": "success",
+      "num_fragments": 12,
+      "prompt_tokens": 4172,
+      "completion_tokens": 1709,
+      "total_tokens": 5881
+    },
+    {
+      "doc_id": "doc_098",
+      "status": "success",
+      "num_fragments": 9,
+      "prompt_tokens": 2815,
+      "completion_tokens": 1310,
+      "total_tokens": 4125
+    },
+    {
+      "doc_id": "doc_099",
+      "status": "success",
+      "num_fragments": 6,
+      "prompt_tokens": 2523,
+      "completion_tokens": 1290,
+      "total_tokens": 3813
+    },
+    {
+      "doc_id": "doc_100",
+      "status": "success",
+      "num_fragments": 10,
+      "prompt_tokens": 3882,
+      "completion_tokens": 1595,
+      "total_tokens": 5477
+    }
+  ],
+  "summary": {
+    "total_docs": 100,
+    "success_count": 99,
+    "no_fragments_count": 0,
+    "error_count": 1,
+    "total_prompt_tokens": 408303,
+    "total_completion_tokens": 229791,
+    "total_tokens": 638094
+  }
+}

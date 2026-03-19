@@ -1,0 +1,8 @@
+{
+  "total_requests": 5000,
+  "total_fragments": 25000,
+  "unique_fragments": 1058,
+  "top_k": 5,
+  "elapsed_seconds": 231.721,
+  "avg_seconds_per_request": 0.046
+}

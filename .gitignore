@@ -1,0 +1,20 @@
+# 模型文件（体积较大）
+models/
+
+# 可重新生成的数据（运行 stage2/3/4/5 即可生成）
+data/chroma_db/
+data/saved_fragments/
+results/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/

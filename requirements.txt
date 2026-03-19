@@ -1,0 +1,15 @@
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+tqdm>=4.64.0
+
+# 阶段 2：RAG 构建
+torch>=2.6.0  # CVE-2025-32434 要求，否则 transformers 加载模型会报错
+langchain>=0.3.0
+langchain-chroma>=0.1.0
+langchain-huggingface>=0.1.0
+chromadb>=0.5.0
+sentence-transformers>=2.2.0
+
+# 阶段 5：评测
+rouge-score>=0.1.1
+nltk>=3.8.0
